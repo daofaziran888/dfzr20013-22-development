@@ -29,3 +29,9 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+    # 补交动作的可选定位参数；不用时留空，旧动作不受影响。
+    requirement_id: int | str | None = None
+    footage_id: int | str | None = None
+    order_id: int | str | None = None
+    signer: str | None = None
+    group: str | None = None
